@@ -53,14 +53,14 @@ try {
       if (entry.isDirectory()) await updateSocialImages(file);
       else if (entry.isFile() && entry.name.endsWith('.html')) {
         let html = await readFile(file, 'utf8');
-        html = html.replace(/(<meta\\s+(?:property="og:image"|name="twitter:image")\\s+content=")[^"]*(")/g, `$1${socialImage}$2`);
-        html = html.replace(/(<meta\\s+property="og:image:alt"\\s+content=")[^"]*(")/g, `$1${christmasActive ? 'Purvey Christmas P icon' : 'Purvey P icon'}$2`);
+        html = html.replace(/(<meta\s+(?:property="og:image"|name="twitter:image")\s+content=")[^"]*(")/g, `$1${socialImage}$2`);
+        html = html.replace(/(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/g, `$1${christmasActive ? 'Purvey Christmas P icon' : 'Purvey P icon'}$2`);
         await writeFile(file, html);
       }
     }
   };
   await updateSocialImages(staging);
-  if (preview) await writeFile(path.join(staging, 'robots.txt'), 'User-agent: *\\nDisallow: /\\n');
+  if (preview) await writeFile(path.join(staging, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
   await rm(output, {recursive: true, force: true});
   await rename(staging, output);
   console.log(`Built ${posts.length} ${preview ? 'local preview' : 'published Sanity'} articles → ${path.relative(root, output)}/`);
