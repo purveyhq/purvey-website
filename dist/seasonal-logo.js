@@ -15,6 +15,6 @@
   }
 
   document.querySelectorAll('[data-seasonal-favicon]').forEach((icon) => {
-    icon.href = christmasActive ? '/purvey-yuletide-icon.svg' : icon.dataset.defaultHref;
+    icon.href = christmasActive ? '/purvey-yuletide-icon-128.png' : icon.dataset.defaultHref;
   });
 })();
