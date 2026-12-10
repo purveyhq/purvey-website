@@ -324,3 +324,27 @@ html.page-glide-active{scroll-behavior:auto!important}
  .purvey-footer .footer-bottom{align-items:flex-start;flex-direction:column;gap:13px;padding:20px 0 28px}
 }
 @media(prefers-reduced-motion:reduce){.purvey-footer .footer-social-link,.purvey-footer .footer-group a{transition:none}}
+
+/* Footer refinement: typography, spacing, link hover and explicit mobile visibility. */
+.purvey-footer .footer-group h2{
+  font-family:'Source Sans 3',sans-serif;
+  font-size:14px;
+  line-height:20px;
+  font-weight:600;
+}
+.purvey-footer .footer-brand p{margin-bottom:16px}
+@media(hover:hover){
+  .purvey-footer .footer-group a:hover,
+  .purvey-footer .footer-bottom .legal-links a:hover{color:var(--teal)}
+}
+@media(max-width:1000px){
+  .purvey-footer .footer-top{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+  .purvey-footer .footer-nav{display:grid;visibility:visible;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;opacity:1}
+}
+@media(max-width:760px){
+  .purvey-footer .footer-top{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+  .purvey-footer .footer-nav{display:grid;visibility:visible;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;opacity:1}
+  .purvey-footer .footer-group{display:flex;visibility:visible}
+  .purvey-footer .footer-group h2{font-size:14px;line-height:20px;font-weight:600}
+  .purvey-footer .footer-brand p{margin-bottom:16px}
+}
