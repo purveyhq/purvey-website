@@ -410,6 +410,6 @@ html.page-glide-active{scroll-behavior:auto!important}
   .purvey-footer .footer-social-link svg{width:29px;height:29px}
 }
 
-/* Keep the complete social-icon row aligned with the footer brand column. */
-.purvey-footer .footer-socials{align-self:flex-start;margin-left:0;padding-left:0}
+/* Shift the complete social row together so the visible icon artwork aligns with the brand column. */
+.purvey-footer .footer-socials{align-self:flex-start;margin-left:-13px;padding-left:0}
 .purvey-footer .footer-social-link svg{transform:none}
