@@ -409,3 +409,7 @@ html.page-glide-active{scroll-behavior:auto!important}
   }
   .purvey-footer .footer-social-link svg{width:29px;height:29px}
 }
+
+/* Align the Facebook glyph optically with the left edge of the footer brand above it. */
+.purvey-footer .footer-socials{align-self:flex-start;margin-left:0;padding-left:0}
+.purvey-footer .footer-social-link:first-child svg{transform:translateX(-4px)}
