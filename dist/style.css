@@ -310,7 +310,7 @@ html.page-glide-active{scroll-behavior:auto!important}
 }
 @media(max-width:1000px){
  .purvey-footer .footer-top{grid-template-columns:1fr;gap:34px}
- .purvey-footer .footer-nav{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;row-gap:32px}
+ .purvey-footer .footer-nav{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;row-gap:32px}
  .purvey-footer .footer-brand .logo-window{width:160px;height:52px}
 }
 @media(max-width:760px){
@@ -343,7 +343,7 @@ html.page-glide-active{scroll-behavior:auto!important}
 }
 @media(max-width:760px){
   .purvey-footer .footer-top{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
-  .purvey-footer .footer-nav{display:grid;visibility:visible;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;opacity:1}
+  .purvey-footer .footer-nav{display:grid;visibility:visible;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;opacity:1}
   .purvey-footer .footer-group{display:flex;visibility:visible}
   .purvey-footer .footer-group h2{font-size:14px;line-height:20px;font-weight:600}
   .purvey-footer .footer-brand p{margin-bottom:16px}
