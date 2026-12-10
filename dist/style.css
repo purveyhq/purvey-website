@@ -375,3 +375,14 @@ html.page-glide-active{scroll-behavior:auto!important}
     overflow:visible;
   }
 }
+
+
+/* Wordmark refinement: visually blend the white image canvas into the page and give the footer mark more presence. */
+.logo-window img[data-seasonal-logo]{mix-blend-mode:multiply}
+.purvey-footer .footer-brand .logo-window{width:190px;height:62px}
+@media(max-width:1000px){
+  .purvey-footer .footer-brand .logo-window{width:190px;height:62px}
+}
+@media(max-width:760px){
+  .purvey-footer .footer-brand .logo-window{width:176px;height:58px}
+}
