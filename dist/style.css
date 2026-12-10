@@ -386,3 +386,26 @@ html.page-glide-active{scroll-behavior:auto!important}
 @media(max-width:760px){
   .purvey-footer .footer-brand .logo-window{width:176px;height:58px}
 }
+
+
+/* Footer social links: larger icons and accessible touch targets. */
+.purvey-footer .footer-socials{gap:10px}
+.purvey-footer .footer-social-link{
+  width:44px;
+  height:44px;
+  min-width:44px;
+  min-height:44px;
+  flex:0 0 44px;
+}
+.purvey-footer .footer-social-link svg{width:26px;height:26px}
+@media(max-width:760px){
+  .purvey-footer .footer-socials{gap:10px}
+  .purvey-footer .footer-social-link{
+    width:48px;
+    height:48px;
+    min-width:48px;
+    min-height:48px;
+    flex-basis:48px;
+  }
+  .purvey-footer .footer-social-link svg{width:29px;height:29px}
+}
