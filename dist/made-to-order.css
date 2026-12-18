@@ -1,0 +1,14 @@
+/* Made-to-order homepage feature — isolated styles, using Purvey's existing tokens and components. */
+.made-to-order{padding-top:34px;padding-bottom:34px}
+.made-to-order__visual{position:relative;min-height:390px;overflow:hidden;border-radius:16px;background:#20202b;isolation:isolate}
+.made-to-order__visual>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 43%;z-index:-2}
+.made-to-order__shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,9,59,.78) 0%,rgba(9,9,59,.58) 38%,rgba(9,9,59,.08) 78%)}
+.made-to-order__content{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:390px;width:min(620px,65%);padding:52px 54px;color:#fff}
+.made-to-order__content h2{max-width:600px;color:#fff;font-family:'DM Serif Display',serif;font-size:clamp(38px,4.2vw,58px);font-weight:400;line-height:1.08;letter-spacing:-.035em}
+.made-to-order__rotator{display:inline-grid;vertical-align:baseline;position:relative;min-width:0}
+.made-to-order__word{grid-area:1/1;opacity:0;transform:translateY(12px);filter:blur(3px);transition:opacity .35s ease,transform .35s ease,filter .35s ease;white-space:normal}
+.made-to-order__word.is-active{opacity:1;transform:translateY(0);filter:none}
+.made-to-order__cta{margin-top:26px;background:var(--teal);border-color:var(--teal);color:var(--navy)}
+.made-to-order__cta:hover{background:#78e5e8;border-color:#78e5e8}
+@media(max-width:760px){.made-to-order{padding-top:22px;padding-bottom:22px}.made-to-order__visual{min-height:420px;border-radius:14px}.made-to-order__visual>img{object-position:58% center}.made-to-order__shade{background:linear-gradient(90deg,rgba(9,9,59,.78),rgba(9,9,59,.45) 72%,rgba(9,9,59,.22))}.made-to-order__content{width:100%;min-height:420px;padding:32px 25px;justify-content:flex-end;padding-bottom:34px}.made-to-order__content h2{max-width:460px;font-size:clamp(35px,9vw,48px)}.made-to-order__cta{margin-top:20px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.made-to-order__word{transition:none}.made-to-order__word:not(.is-active){display:none}}
