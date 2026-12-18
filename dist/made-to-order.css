@@ -46,9 +46,9 @@
   max-width:610px;
   margin:0;
   color:#fff;
-  font-family:'DM Serif Display',serif;
+  font-family:'Sora',sans-serif;
   font-size:clamp(36px,4.2vw,52px);
-  font-weight:400;
+  font-weight:500;
   line-height:1.08;
   letter-spacing:-.035em;
   text-wrap:balance;
@@ -73,6 +73,7 @@
 }
 .made-to-order__cta{
   margin-top:24px;
+  font-family:'Source Sans 3',sans-serif;
   background:var(--teal);
   border-color:var(--teal);
   color:var(--navy);
