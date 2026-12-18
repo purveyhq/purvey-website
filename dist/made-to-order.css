@@ -1,6 +1,6 @@
 /* Made-to-order homepage section. Uses the live site's wrap, heading, button and brand tokens. */
 .made-to-order{
-  padding-block:32px 38px;
+  padding-block:24px 28px;
 }
 .made-to-order__visual{
   position:relative;
@@ -86,7 +86,7 @@
   outline-offset:4px;
 }
 @media(max-width:1000px){
-  .made-to-order{padding-block:28px 32px}
+  .made-to-order{padding-block:22px 26px}
   .made-to-order__visual,.made-to-order__content{min-height:350px}
   .made-to-order__content{width:min(620px,74%);padding:40px}
   .made-to-order__content h2{font-size:clamp(34px,4.8vw,46px)}
